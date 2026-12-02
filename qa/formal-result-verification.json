@@ -1,0 +1,185 @@
+{
+  "status": "passed",
+  "test_results_accessed": true,
+  "freeze_sha256": "48a9ed4540250f36d64d667e8d12a89588e5fad8a8a1d2a48517aaa1d3eece65",
+  "evaluations": 28,
+  "formal_learned_runs": 24,
+  "baselines": 4,
+  "per_origin_metric_rows_recomputed": 55692,
+  "main_table_rows_recomputed": 84,
+  "nonoverlap_table_rows_recomputed": 84,
+  "paired_bootstrap_rows_recomputed": 24,
+  "bootstrap_draws_each": 2000,
+  "masks_targets_scaler_paired_across_all_models": true,
+  "eval_invocations_verified": 28,
+  "inventory": [
+    {
+      "station": "ETTh1",
+      "method": "dlinear_clean",
+      "seed": 11,
+      "summary_sha256": "224e3e38aa459eddccb0fd894161b0c02e53c855db4fd9481026de96670f8a43"
+    },
+    {
+      "station": "ETTh1",
+      "method": "dlinear_clean",
+      "seed": 22,
+      "summary_sha256": "c6da8fd30ba68fc4560c18594dcb57598cb74e4eeabfb5c25b0204fdc9f5da29"
+    },
+    {
+      "station": "ETTh1",
+      "method": "dlinear_clean",
+      "seed": 33,
+      "summary_sha256": "ddc071d08e7d1af06126327044b00e971878101be26ad113cffe46a15d923220"
+    },
+    {
+      "station": "ETTh1",
+      "method": "dlinear_random48",
+      "seed": 11,
+      "summary_sha256": "79cd92b8e4829fd95d11f6fc5b72990d5d851a8cf15485e58b516cac54409a4d"
+    },
+    {
+      "station": "ETTh1",
+      "method": "dlinear_random48",
+      "seed": 22,
+      "summary_sha256": "e154dd68168d52d9885ebf56d3138d180418e73177bc26f369edd49b953d952c"
+    },
+    {
+      "station": "ETTh1",
+      "method": "dlinear_random48",
+      "seed": 33,
+      "summary_sha256": "d05d6af684ec9b4d7dd00408e0100412db97254f67a719dfa8d058a6d686fd06"
+    },
+    {
+      "station": "ETTh1",
+      "method": "dlinear_tail48",
+      "seed": 11,
+      "summary_sha256": "b7461abe8597ae3bfbe535ec9cbd1a8d58339198b4e45aa0445cc53e8135e57b"
+    },
+    {
+      "station": "ETTh1",
+      "method": "dlinear_tail48",
+      "seed": 22,
+      "summary_sha256": "22af0ee565879a4ecdd74d27c6f4491716fab451b180b54eacb3b5a03ca00201"
+    },
+    {
+      "station": "ETTh1",
+      "method": "dlinear_tail48",
+      "seed": 33,
+      "summary_sha256": "71b7683b4b6f9bdd4da1324f30f902933a70c77c8b9a168eb05671bef43894dc"
+    },
+    {
+      "station": "ETTh1",
+      "method": "last",
+      "seed": null,
+      "summary_sha256": "ef2952ceaa31a6275b5834810fb1afe56811adb5dabe1524f08c8f06fcfb38f9"
+    },
+    {
+      "station": "ETTh1",
+      "method": "patchtst_clean",
+      "seed": 11,
+      "summary_sha256": "ea014166c0b05f41ff4ab28e085f51558b9c4b2ff97fec84536dbf38dc78cda8"
+    },
+    {
+      "station": "ETTh1",
+      "method": "patchtst_clean",
+      "seed": 22,
+      "summary_sha256": "147e06540f6c06a601a8874da8dc1b866b008f745d1b318c002bc2c0a5f16ed6"
+    },
+    {
+      "station": "ETTh1",
+      "method": "patchtst_clean",
+      "seed": 33,
+      "summary_sha256": "b09ca61ebb3bfe414a74fd38967cc89ff26ff3424d17f849f373f6af6cb19501"
+    },
+    {
+      "station": "ETTh1",
+      "method": "seasonal",
+      "seed": null,
+      "summary_sha256": "371a386cf83e662b903f9fe638c9b4904111e3b06d07078fb353082cb55427b7"
+    },
+    {
+      "station": "ETTh2",
+      "method": "dlinear_clean",
+      "seed": 11,
+      "summary_sha256": "01fb7248bcdaea0f9483ec1e9633787b114a85e9fa5b3bde8bfb9683c6cb4dab"
+    },
+    {
+      "station": "ETTh2",
+      "method": "dlinear_clean",
+      "seed": 22,
+      "summary_sha256": "1a679ee695f0f9457a76349ab6a49433c523fc147488ad236c7bda307f07500e"
+    },
+    {
+      "station": "ETTh2",
+      "method": "dlinear_clean",
+      "seed": 33,
+      "summary_sha256": "c59b56518b5604d0596a05f3501d5b4b8f9b401aa054a01515e694748ee29383"
+    },
+    {
+      "station": "ETTh2",
+      "method": "dlinear_random48",
+      "seed": 11,
+      "summary_sha256": "a7f5e407fbc40b6381b6c122a598f22c47bbc2f96da749d52dff06d28507f007"
+    },
+    {
+      "station": "ETTh2",
+      "method": "dlinear_random48",
+      "seed": 22,
+      "summary_sha256": "e5ba7ffaeb436dfed1c6ce79de76a262d228eb1ce9d3b119046ff6d3e18a6964"
+    },
+    {
+      "station": "ETTh2",
+      "method": "dlinear_random48",
+      "seed": 33,
+      "summary_sha256": "5b83a6cf4a6fa6ded7513cccd9570b3ad0729521cd665606c5de9535db788af7"
+    },
+    {
+      "station": "ETTh2",
+      "method": "dlinear_tail48",
+      "seed": 11,
+      "summary_sha256": "671728bc679c2fb00edf47b569aa8a5e923b4edf5b61adb39dc4056eb9986768"
+    },
+    {
+      "station": "ETTh2",
+      "method": "dlinear_tail48",
+      "seed": 22,
+      "summary_sha256": "2bb47a7a64053c8a6f1f044cd7a15827fc3bad3faa8a95e01d284a2c380fe578"
+    },
+    {
+      "station": "ETTh2",
+      "method": "dlinear_tail48",
+      "seed": 33,
+      "summary_sha256": "7a1578a7b71f7ebab5e1a69fb9e9359f39a77411ce0de7b76696c02b692d3f20"
+    },
+    {
+      "station": "ETTh2",
+      "method": "last",
+      "seed": null,
+      "summary_sha256": "7d2481bb550d79cd7fcd1c2277ce8f3337bf4d9229f515b143dc013aa0ce9d52"
+    },
+    {
+      "station": "ETTh2",
+      "method": "patchtst_clean",
+      "seed": 11,
+      "summary_sha256": "fb31464e92d0e3f4f6914053f6b4697e77516ab0af2d4f194cfbc00713703342"
+    },
+    {
+      "station": "ETTh2",
+      "method": "patchtst_clean",
+      "seed": 22,
+      "summary_sha256": "c7103653e1ac3599d110de59c2c96d609bc6aaf39ecdbf8b16f0998e22635a80"
+    },
+    {
+      "station": "ETTh2",
+      "method": "patchtst_clean",
+      "seed": 33,
+      "summary_sha256": "0755431bfac3c80115e389549d19bda2dc3ed246f02682a054923b684c4bf910"
+    },
+    {
+      "station": "ETTh2",
+      "method": "seasonal",
+      "seed": null,
+      "summary_sha256": "9e672b956459b3eca3e8ea8dd4249d750edba691eda2a214a43b6f98aa7ff104"
+    }
+  ]
+}

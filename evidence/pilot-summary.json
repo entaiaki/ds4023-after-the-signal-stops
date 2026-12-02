@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "date": "2026-11-16",
+  "pilot_config": {
+    "seed": 7,
+    "max_epochs": 20,
+    "patience": 7,
+    "batch_size": 32,
+    "criterion": "minimum clean validation standardized MSE"
+  },
+  "runs": [
+    {
+      "station": "ETTh1",
+      "model": "dlinear",
+      "lr": 0.001,
+      "seed": 7,
+      "best_val_mse": 0.09057484868584875,
+      "best_epoch": 5,
+      "epochs_completed": 12,
+      "epoch_seconds_total": 3.4806678000022657,
+      "run_wall_seconds": null,
+      "test_access": false
+    },
+    {
+      "station": "ETTh1",
+      "model": "dlinear",
+      "lr": 0.01,
+      "seed": 7,
+      "best_val_mse": 0.10686661375214232,
+      "best_epoch": 1,
+      "epochs_completed": 8,
+      "epoch_seconds_total": 2.563057400082471,
+      "run_wall_seconds": null,
+      "test_access": false
+    },
+    {
+      "station": "ETTh1",
+      "model": "patchtst",
+      "lr": 0.0001,
+      "seed": 7,
+      "best_val_mse": 0.09365463120984895,
+      "best_epoch": 1,
+      "epochs_completed": 8,
+      "epoch_seconds_total": 9.301597400015453,
+      "run_wall_seconds": null,
+      "test_access": false
+    },
+    {
+      "station": "ETTh1",
+      "model": "patchtst",
+      "lr": 0.001,
+      "seed": 7,
+      "best_val_mse": 0.10425204768819347,
+      "best_epoch": 2,
+      "epochs_completed": 9,
+      "epoch_seconds_total": 10.606184299947927,
+      "run_wall_seconds": null,
+      "test_access": false
+    },
+    {
+      "station": "ETTh2",
+      "model": "dlinear",
+      "lr": 0.001,
+      "seed": 7,
+      "best_val_mse": 0.1748669996560469,
+      "best_epoch": 8,
+      "epochs_completed": 15,
+      "epoch_seconds_total": 4.523994900053367,
+      "run_wall_seconds": null,
+      "test_access": false
+    },
+    {
+      "station": "ETTh2",
+      "model": "dlinear",
+      "lr": 0.01,
+      "seed": 7,
+      "best_val_mse": 0.22887279640915048,
+      "best_epoch": 1,
+      "epochs_completed": 8,
+      "epoch_seconds_total": 2.3758905999711715,
+      "run_wall_seconds": null,
+      "test_access": false
+    },
+    {
+      "station": "ETTh2",
+      "model": "patchtst",
+      "lr": 0.0001,
+      "seed": 7,
+      "best_val_mse": 0.1820827929722278,
+      "best_epoch": 1,
+      "epochs_completed": 8,
+      "epoch_seconds_total": 9.440491600020323,
+      "run_wall_seconds": null,
+      "test_access": false
+    },
+    {
+      "station": "ETTh2",
+      "model": "patchtst",
+      "lr": 0.001,
+      "seed": 7,
+      "best_val_mse": 0.2091070756613359,
+      "best_epoch": 1,
+      "epochs_completed": 8,
+      "epoch_seconds_total": 9.373836399958236,
+      "run_wall_seconds": 10.52378819999285,
+      "test_access": false
+    }
+  ],
+  "selected_lrs": {
+    "ETTh1": {
+      "dlinear": 0.001,
+      "patchtst": 0.0001
+    },
+    "ETTh2": {
+      "dlinear": 0.001,
+      "patchtst": 0.0001
+    }
+  },
+  "feasible": true,
+  "decision": "Keep all 24 formal runs, batch32 and planned architectures. No test results accessed.",
+  "timing_note": "epoch totals include train and validation, exclude serialization and startup. Earlier pilots predate the run_wall_seconds field; no values imputed."
+}

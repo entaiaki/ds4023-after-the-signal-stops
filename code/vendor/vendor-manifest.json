@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "sources": {
+    "LTSF-Linear": {
+      "repository": "https://github.com/cure-lab/LTSF-Linear",
+      "commit": "0c113668a3b88c4c4ee586b8c5ec3e539c4de5a6",
+      "license_file": "LTSF-Linear/LICENSE",
+      "files": [
+        {
+          "path": "LTSF-Linear/models/DLinear.py",
+          "upstream_path": "models/DLinear.py",
+          "git_blob": "1cf739ab3de99497d0225610153a05c52609c760",
+          "bytes": 3661,
+          "sha256": "0893b53cb6473d6bdca7aeca514cb3ee12efa6df227c29c4469571c9711451cc"
+        },
+        {
+          "path": "LTSF-Linear/LICENSE",
+          "upstream_path": "LICENSE",
+          "git_blob": "cf304c730facb7c19bb4204e9606c3fa4dd68a1d",
+          "bytes": 11399,
+          "sha256": "195440db73029b048f34f3a8509add1611d6608e1edafb766eb398a65300f7a2"
+        }
+      ]
+    },
+    "PatchTST": {
+      "repository": "https://github.com/yuqinie98/PatchTST",
+      "commit": "204c21efe0b39603ad6e2ca640ef5896646ab1a9",
+      "license_file": "PatchTST/LICENSE",
+      "files": [
+        {
+          "path": "PatchTST/PatchTST_supervised/models/PatchTST.py",
+          "upstream_path": "PatchTST_supervised/models/PatchTST.py",
+          "git_blob": "5906049dbc663a154160c289b7a237899007ed5d",
+          "bytes": 5442,
+          "sha256": "49d8bb865e1226d6338842f4b33c4bc6992cefb048dc2a4a5a8c410ca708586b"
+        },
+        {
+          "path": "PatchTST/PatchTST_supervised/layers/PatchTST_backbone.py",
+          "upstream_path": "PatchTST_supervised/layers/PatchTST_backbone.py",
+          "git_blob": "55f79561f33aa16e40a9080347c7bbce6dfd0b52",
+          "bytes": 17968,
+          "sha256": "df67173153787c2356bdfb6491159cd754332ef7382986efe879e1fbea8ebf26"
+        },
+        {
+          "path": "PatchTST/PatchTST_supervised/layers/PatchTST_layers.py",
+          "upstream_path": "PatchTST_supervised/layers/PatchTST_layers.py",
+          "git_blob": "11b5bd68a94c25cfcacf2e1eb0b469ae24342408",
+          "bytes": 4720,
+          "sha256": "21c06c70a90c60ee2a269b5c600c702834dea22cdfd72915e6b0f8b4a28db3f6"
+        },
+        {
+          "path": "PatchTST/PatchTST_supervised/layers/RevIN.py",
+          "upstream_path": "PatchTST_supervised/layers/RevIN.py",
+          "git_blob": "f7fed8176617fd21063b30798e1d2931473c4b33",
+          "bytes": 2083,
+          "sha256": "e64c0ccded9228b347134e7368420d3fb10f70c75145b5ff2d8bdd8c3af59df6"
+        },
+        {
+          "path": "PatchTST/LICENSE",
+          "upstream_path": "LICENSE",
+          "git_blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "bytes": 11357,
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,25 @@
+﻿station,metric,condition,contrast,block_days,is_primary_block,resamples,rng_seed,mean_paired_difference,ci_95_low,ci_95_high,origin_count
+ETTh1,mse_standardized,clean,DLinear tail48-trained minus DLinear clean-trained,4,False,2000,20261116,0.0025237084773178857,-0.0002631589517577078,0.005643028352849838,117
+ETTh1,mse_standardized,clean,DLinear tail48-trained minus DLinear clean-trained,7,True,2000,20261116,0.0025237084773178857,-7.366888931617205e-05,0.005812891332046701,117
+ETTh1,mse_standardized,clean,DLinear tail48-trained minus DLinear clean-trained,14,False,2000,20261116,0.0025237084773178857,-8.453879058431712e-05,0.005285352881990445,117
+ETTh1,mae_raw,clean,DLinear tail48-trained minus DLinear clean-trained,4,False,2000,20261116,0.04841819923487823,-0.005611765694584266,0.10789975999427318,117
+ETTh1,mae_raw,clean,DLinear tail48-trained minus DLinear clean-trained,7,True,2000,20261116,0.04841819923487823,-0.0008841323122339688,0.101688018364784,117
+ETTh1,mae_raw,clean,DLinear tail48-trained minus DLinear clean-trained,14,False,2000,20261116,0.04841819923487823,0.000762694776907271,0.09636651625660407,117
+ETTh1,mse_standardized,tail_k96,DLinear tail48-trained minus DLinear clean-trained,4,False,2000,20261116,-0.005860405206089879,-0.010164018733766381,-0.0019952641537002865,117
+ETTh1,mse_standardized,tail_k96,DLinear tail48-trained minus DLinear clean-trained,7,True,2000,20261116,-0.005860405206089879,-0.01056953172475434,-0.0018971830543538964,117
+ETTh1,mse_standardized,tail_k96,DLinear tail48-trained minus DLinear clean-trained,14,False,2000,20261116,-0.005860405206089879,-0.009873407062683906,-0.0020545152594032444,117
+ETTh1,mae_raw,tail_k96,DLinear tail48-trained minus DLinear clean-trained,4,False,2000,20261116,-0.055581086890989555,-0.1063381271781745,-0.005936345568409736,117
+ETTh1,mae_raw,tail_k96,DLinear tail48-trained minus DLinear clean-trained,7,True,2000,20261116,-0.055581086890989555,-0.10568574245838697,-0.003699328710041247,117
+ETTh1,mae_raw,tail_k96,DLinear tail48-trained minus DLinear clean-trained,14,False,2000,20261116,-0.055581086890989555,-0.10286964291011506,-0.008042253468960444,117
+ETTh2,mse_standardized,clean,DLinear tail48-trained minus DLinear clean-trained,4,False,2000,20261116,0.01597512962135676,0.00825954708119593,0.02433076446207658,117
+ETTh2,mse_standardized,clean,DLinear tail48-trained minus DLinear clean-trained,7,True,2000,20261116,0.01597512962135676,0.007520492551579089,0.025399507170559978,117
+ETTh2,mse_standardized,clean,DLinear tail48-trained minus DLinear clean-trained,14,False,2000,20261116,0.01597512962135676,0.008003772272203195,0.02460612740612273,117
+ETTh2,mae_raw,clean,DLinear tail48-trained minus DLinear clean-trained,4,False,2000,20261116,0.23121549159373314,0.12808113983723513,0.3451118568069915,117
+ETTh2,mae_raw,clean,DLinear tail48-trained minus DLinear clean-trained,7,True,2000,20261116,0.23121549159373314,0.12001742332579408,0.3558611896897312,117
+ETTh2,mae_raw,clean,DLinear tail48-trained minus DLinear clean-trained,14,False,2000,20261116,0.23121549159373314,0.12108753187703954,0.3518017882635111,117
+ETTh2,mse_standardized,tail_k96,DLinear tail48-trained minus DLinear clean-trained,4,False,2000,20261116,-0.015662920213601956,-0.02316596121056124,-0.008076190368235689,117
+ETTh2,mse_standardized,tail_k96,DLinear tail48-trained minus DLinear clean-trained,7,True,2000,20261116,-0.015662920213601956,-0.023736690621102428,-0.008049401138373427,117
+ETTh2,mse_standardized,tail_k96,DLinear tail48-trained minus DLinear clean-trained,14,False,2000,20261116,-0.015662920213601956,-0.02252327170666013,-0.008790133326069009,117
+ETTh2,mae_raw,tail_k96,DLinear tail48-trained minus DLinear clean-trained,4,False,2000,20261116,-0.16767619545982773,-0.25665259928445194,-0.07196591149198375,117
+ETTh2,mae_raw,tail_k96,DLinear tail48-trained minus DLinear clean-trained,7,True,2000,20261116,-0.16767619545982773,-0.26733917509049093,-0.06918802178992851,117
+ETTh2,mae_raw,tail_k96,DLinear tail48-trained minus DLinear clean-trained,14,False,2000,20261116,-0.16767619545982773,-0.25972912167212225,-0.08204606062496496,117

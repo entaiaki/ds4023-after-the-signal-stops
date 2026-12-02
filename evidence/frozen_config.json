@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "frozen_at_utc": "2026-11-16T02:50:12.888944+00:00",
+  "selected_lrs": {
+    "ETTh1": {
+      "dlinear": 0.001,
+      "patchtst": 0.0001
+    },
+    "ETTh2": {
+      "dlinear": 0.001,
+      "patchtst": 0.0001
+    }
+  },
+  "formal": {
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "batch_size": 32,
+    "max_epochs": 50,
+    "patience": 7,
+    "input_length": 336,
+    "horizon": 96,
+    "recipes": {
+      "dlinear": [
+        "clean",
+        "random48",
+        "tail48"
+      ],
+      "patchtst": [
+        "clean"
+      ]
+    }
+  },
+  "data_sha256": {
+    "ETTh1": "f18de3ad269cef59bb07b5438d79bb3042d3be49bdeecf01c1cd6d29695ee066",
+    "ETTh2": "a3dc2c597b9218c7ce1cd55eb77b283fd459a1d09d753063f944967dd6b9218b"
+  },
+  "code_sha256": {
+    "evaluate.py": "775bc96fa3461ce2c1d904a5ceca9f1383f9cd35f0b993bc7f856b72de1f42ec",
+    "experiment/__init__.py": "d0887c6c14b1004ed7b7daa0b2484d3ebbfb2b58f16a0799851e9b062f29d6a5",
+    "experiment/data.py": "953bcf5abbb178c9fb584149c74b400a133fe52ce96aecb5625675cb01e1284b",
+    "experiment/protocol.py": "1b6ffa86b5ba6d98c24cd2674749304918407d9f5bf26b2a739e6f8ad802a11a",
+    "models.py": "8179a522f28965f6d3c47643abd7d2938f67fc2a0426893df5db86faa12a3f22",
+    "prepare_data.py": "a4e5363d373b75f83d8d33bf4328ac0ed425aafee557e1dc6d3340abcac36300",
+    "train.py": "c0f7884fa9f947a09f0ceb243f0c718fb26245776d631d672dceb9678e2f7440",
+    "training.py": "33756ec72bb0f903a5b1387391cae48cd2c9f599a24cc2e40be0ff16114c6592",
+    "vendor/LTSF-Linear/models/DLinear.py": "0893b53cb6473d6bdca7aeca514cb3ee12efa6df227c29c4469571c9711451cc",
+    "vendor/PatchTST/PatchTST_supervised/layers/PatchTST_backbone.py": "df67173153787c2356bdfb6491159cd754332ef7382986efe879e1fbea8ebf26",
+    "vendor/PatchTST/PatchTST_supervised/layers/PatchTST_layers.py": "21c06c70a90c60ee2a269b5c600c702834dea22cdfd72915e6b0f8b4a28db3f6",
+    "vendor/PatchTST/PatchTST_supervised/layers/RevIN.py": "e64c0ccded9228b347134e7368420d3fb10f70c75145b5ff2d8bdd8c3af59df6",
+    "vendor/PatchTST/PatchTST_supervised/models/PatchTST.py": "49d8bb865e1226d6338842f4b33c4bc6992cefb048dc2a4a5a8c410ca708586b"
+  },
+  "model_configs": {
+    "dlinear": {
+      "input_length": 336,
+      "horizon": 96,
+      "channels": 1,
+      "moving_average_kernel": 25,
+      "individual": false,
+      "implementation": "official LTSF-Linear DLinear"
+    },
+    "patchtst": {
+      "input_length": 336,
+      "horizon": 96,
+      "channels": 1,
+      "layers": 2,
+      "d_model": 64,
+      "heads": 4,
+      "feedforward": 128,
+      "patch_length": 16,
+      "stride": 8,
+      "padding_patch": "end",
+      "dropout": 0.2,
+      "fc_dropout": 0.0,
+      "head_dropout": 0.0,
+      "revin": true,
+      "affine": false,
+      "subtract_last": false,
+      "decomposition": false,
+      "individual": false,
+      "implementation": "official PatchTST supervised"
+    }
+  },
+  "selected_from": "8 seed-7 pilot candidates; clean validation MSE only; 20 epoch cap / patience 7. Test not accessed.",
+  "pilot_summary": "evidence/pilot-summary.json",
+  "analysis_plan_sha256": "98de16f2604793b2ea1e6aab4abc795c8d4ac9b32c4fbf87ea095ec28c860a17",
+  "validation": "30 CPU checks passed; val CLI independently recomputed; see qa/val-cli-verification.json"
+}

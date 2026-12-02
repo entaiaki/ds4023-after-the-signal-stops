@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "test_access": false,
+  "models": [
+    {
+      "model": "dlinear",
+      "split": "val",
+      "origins": 117,
+      "stored_conditions": 15,
+      "logical_conditions": 7,
+      "per_origin_metric_rows_recomputed": 1989,
+      "passed": true
+    },
+    {
+      "model": "seasonal",
+      "split": "val",
+      "origins": 117,
+      "stored_conditions": 15,
+      "logical_conditions": 7,
+      "per_origin_metric_rows_recomputed": 1989,
+      "passed": true
+    }
+  ],
+  "cross_model_masks_and_targets_identical": true,
+  "meaning": "CPU validation-only CLI integration; not formal experiment results"
+}

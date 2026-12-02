@@ -1,0 +1,45 @@
+{
+  "declared_date": "2026-11-16",
+  "stage": "Before model training or test evaluation",
+  "primary_metrics": [
+    "standardized MSE",
+    "OT original-scale MAE"
+  ],
+  "report_separately": [
+    "ETTh1",
+    "ETTh2"
+  ],
+  "training_seeds": [
+    11,
+    22,
+    33
+  ],
+  "random_mask_seeds": [
+    1001,
+    1002,
+    1003,
+    1004,
+    1005
+  ],
+  "aggregation": "compute each prediction error first; average 96 horizons and 5 random masks within origin; mean over origins within training seed; mean and sample standard deviation across 3 training seeds",
+  "primary_augmentation_contrast": "DLinear tail augmentation minus clean-trained DLinear, separately for clean and tail96",
+  "conditional_bootstrap": {
+    "paired_by": "station and origin; seed errors averaged within origin",
+    "block_days": [
+      4,
+      7,
+      14
+    ],
+    "primary_block_days": 7,
+    "resamples": 2000,
+    "rng_seed": 20261116,
+    "interpretation": "Conditional on these stations, trained models and test interval; not population-wide or IID-window significance"
+  },
+  "nonoverlap_sensitivity": "reuse every fourth daily origin, starting at 11520, to obtain 96-hour-spaced targets",
+  "forecast_illustration": {
+    "primary_origin": 11520,
+    "condition": "tail96",
+    "secondary_selection": "largest clean-trained DLinear tail96 origin error; explicitly labeled worst case"
+  },
+  "stopping": "No extra architectures, datasets, horizons or test-guided hyperparameter changes after configuration freeze."
+}
